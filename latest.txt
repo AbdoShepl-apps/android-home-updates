@@ -1,1 +1,1 @@
-AH1|24.0.0.0|AndroidHome-24.0.exe|e87f52a7280c4b252d2074c767168ef455f83526a80ce058a6dfb400e7e0da0e|مفتاح إيقاف عن بُعد للمالك، والتحديثات بقت إجبارية تلقائيًا.|Owner remote kill switch, and updates are now automatically mandatory.
+AH1|25.0.0.0|AndroidHome-25.0.exe|e89d273f68c82a0d11c82cbf2e0096f2ac75d2f196229472173321aaca43c499|رسائل التحديث والإيقاف صارت بالعربية الفصحى بصياغة أوضح، وإيقاف التطبيق صار بكلمة واحدة.|Clearer, more elegant update and pause messages, and a one-word remote switch.
