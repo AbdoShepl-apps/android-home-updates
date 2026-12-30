@@ -1,1 +1,1 @@
-AH1|23.0.0.0|AndroidHome-23.0.exe|10fcc8bf7e6698346243cffe9c98e0b4a7187fdc236ff0ff4a693d41bc4f7f71|تحكم كامل من الموبايل فوق أي برنامج، وتطبيق الموبايل بتصميم وتنظيم أحدث، وحماية الملف ببصمة.|Full control from the phone over any app, a cleaner phone app, and a file fingerprint for safety.
+AH1|24.0.0.0|AndroidHome-24.0.exe|fc5031ccc209587c5aeb5092e49e2d4669303b011842c55d98747db86a70015b|مفتاح إيقاف عن بُعد للمالك، والتحديثات بقت إجبارية تلقائيًا.|Owner remote kill switch, and updates are now automatically mandatory.
