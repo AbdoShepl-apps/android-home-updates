@@ -1,0 +1,1 @@
+AH1|18.3.0.0|AndroidHome-18.3.exe|d5c31201d6753e8f497716036b23047ed1dd287f848a0d18817c2a92ba10404a|تحديثات تلقائية، وتثبيت أبسط على مرحلتين.|Automatic updates and a simpler setup.
