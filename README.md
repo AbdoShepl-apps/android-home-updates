@@ -6,7 +6,7 @@
 
 **تطبيقات Android على Windows، في مكان واحد بسيط وسريع**
 
-[تنزيل الإصدار 18.6](AndroidHome-18.6.exe) · Windows 11 · من **عبده شبل**
+[تنزيل الإصدار 18.6](AndroidHome-18.6.exe) · Windows 11 · من **Abdo Shepl**
 
 [صفحة البرنامج](https://abdoshepl-apps.github.io/) · [English page](https://abdoshepl-apps.github.io/en/)
 
@@ -39,6 +39,6 @@ Android apps on Windows, in one simple place. Download `AndroidHome-18.6.exe`, r
 
 ---
 
-© 2026 **Abdo Shepl | عبده شبل**. Android Home is designed and developed by him.
+© 2026 **Abdo Shepl**. Android Home is designed and developed by him.
 
 <sub>[Licences | التراخيص](THIRD-PARTY-LICENSES.txt) · Android, Google Play and Windows are trademarks of their owners. Independent project, not affiliated with Google or Microsoft.</sub>
