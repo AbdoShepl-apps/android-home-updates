@@ -1,1 +1,1 @@
-AH1|21.2.0.0|AndroidHome-21.2.exe|8d29b84305d8902b0e38c9e24f5a3d2f0146e56d8cf4a01dbf15f86d95e0506a|تصميم جديد بمجسمات ثلاثية الأبعاد، وخط أكبر تتحكم فيه، وإصلاح تلقائي إذا لم يستجب Android.|New 3D design, adjustable text size, and automatic repair when Android stops answering.
+AH1|22.0.0.0|AndroidHome-22.0.exe|2683782a2647367cd0814ea550e931e2829d99a4cd8279a77b98dc11c3e0adff|تصميم ثلاثي الأبعاد، إعدادات أبسط وأوضح، حجم خط يتحكم فيه، وإصلاح تلقائي إذا توقف Android عن الاستجابة.|3D design, simpler settings, adjustable text size, and automatic repair if Android stops responding.
