@@ -1,1 +1,1 @@
-AH1|18.6.0.0|AndroidHome-18.6.exe|5a283d49e4fb0db969ec850f0ae019fa5e1efd969d39db3674d7a8bbea41b033|يبدأ Android تلقائيًا مع البرنامج، دون أي نافذة.|Android starts by itself with the program.
+AH1|21.2.0.0|AndroidHome-21.2.exe|8d29b84305d8902b0e38c9e24f5a3d2f0146e56d8cf4a01dbf15f86d95e0506a|تصميم جديد بمجسمات ثلاثية الأبعاد، وخط أكبر تتحكم فيه، وإصلاح تلقائي إذا لم يستجب Android.|New 3D design, adjustable text size, and automatic repair when Android stops answering.
