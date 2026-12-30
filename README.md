@@ -6,7 +6,7 @@
 
 **تطبيقات Android على Windows، في مكان واحد بسيط وسريع**
 
-[تنزيل الإصدار 18.3](AndroidHome-18.3.exe) · Windows 11 · من **عبده شبل**
+[تنزيل الإصدار 18.6](AndroidHome-18.6.exe) · Windows 11 · من **عبده شبل**
 
 [صفحة البرنامج](https://abdoshepl-apps.github.io/) · [English page](https://abdoshepl-apps.github.io/en/)
 
@@ -23,7 +23,7 @@
 
 ## التثبيت
 
-1. نزّل `AndroidHome-18.3.exe` وشغّله.
+1. نزّل `AndroidHome-18.6.exe` وشغّله.
 2. اضغط **تثبيت** ووافق على رسالة Windows.
 3. قد يُطلب إعادة تشغيل الحاسوب مرة واحدة.
 
@@ -31,7 +31,7 @@
 
 ## English
 
-Android apps on Windows, in one simple place. Download `AndroidHome-18.3.exe`, run it, press **Install** and approve the Windows prompt. The first setup downloads Android (about 1.2 GB).
+Android apps on Windows, in one simple place. Download `AndroidHome-18.6.exe`, run it, press **Install** and approve the Windows prompt. The first setup downloads Android (about 1.2 GB).
 
 ## رأيك يهمنا | Feedback
 
