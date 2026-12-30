@@ -37,8 +37,8 @@ Android apps on Windows, in one simple place. Download `AndroidHome-18.3.exe`, r
 
 واجهت مشكلة أو لديك اقتراح؟ [اكتب لنا هنا](https://github.com/AbdoShepl-apps/android-home-updates/issues/new). Found a problem or have an idea? [Open an issue](https://github.com/AbdoShepl-apps/android-home-updates/issues/new).
 
-## التراخيص | Licences
+---
 
-© 2026 Abdo Shepl (AbdoShepl). Android Home is designed and developed by him.
+© 2026 **Abdo Shepl | عبده شبل**. Android Home is designed and developed by him.
 
-Android Home is a launcher and manager. Android itself runs on a separate open source project and other third-party components, each under its own licence: see [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). Android, Google Play and Windows are trademarks of their owners. This project is not affiliated with Google or Microsoft.
+<sub>[Licences | التراخيص](THIRD-PARTY-LICENSES.txt) · Android, Google Play and Windows are trademarks of their owners. Independent project, not affiliated with Google or Microsoft.</sub>
