@@ -6,7 +6,9 @@
 
 **تطبيقات Android على Windows، في مكان واحد بسيط وسريع**
 
-[تنزيل الإصدار 18.3](AndroidHome-18.3.exe) · Windows 11
+[تنزيل الإصدار 18.3](AndroidHome-18.3.exe) · Windows 11 · من **عبده شبل**
+
+[صفحة البرنامج](https://abdoshepl-apps.github.io/) · [English page](https://abdoshepl-apps.github.io/en/)
 
 </div>
 
@@ -31,6 +33,12 @@
 
 Android apps on Windows, in one simple place. Download `AndroidHome-18.3.exe`, run it, press **Install** and approve the Windows prompt. The first setup downloads Android (about 1.2 GB).
 
+## رأيك يهمنا | Feedback
+
+واجهت مشكلة أو لديك اقتراح؟ [اكتب لنا هنا](https://github.com/AbdoShepl-apps/android-home-updates/issues/new). Found a problem or have an idea? [Open an issue](https://github.com/AbdoShepl-apps/android-home-updates/issues/new).
+
 ## التراخيص | Licences
+
+© 2026 Abdo Shepl (AbdoShepl). Android Home is designed and developed by him.
 
 Android Home is a launcher and manager. Android itself runs on a separate open source project and other third-party components, each under its own licence: see [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). Android, Google Play and Windows are trademarks of their owners. This project is not affiliated with Google or Microsoft.
