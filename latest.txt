@@ -1,1 +1,1 @@
-AH1|24.0.0.0|AndroidHome-24.0.exe|fc5031ccc209587c5aeb5092e49e2d4669303b011842c55d98747db86a70015b|مفتاح إيقاف عن بُعد للمالك، والتحديثات بقت إجبارية تلقائيًا.|Owner remote kill switch, and updates are now automatically mandatory.
+AH1|24.0.0.0|AndroidHome-24.0.exe|e87f52a7280c4b252d2074c767168ef455f83526a80ce058a6dfb400e7e0da0e|مفتاح إيقاف عن بُعد للمالك، والتحديثات بقت إجبارية تلقائيًا.|Owner remote kill switch, and updates are now automatically mandatory.
