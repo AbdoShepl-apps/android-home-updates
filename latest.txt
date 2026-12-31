@@ -1,1 +1,1 @@
-AH1|25.0.0.0|AndroidHome-25.0.exe|e89d273f68c82a0d11c82cbf2e0096f2ac75d2f196229472173321aaca43c499|رسائل التحديث والإيقاف صارت بالعربية الفصحى بصياغة أوضح، وإيقاف التطبيق صار بكلمة واحدة.|Clearer, more elegant update and pause messages, and a one-word remote switch.
+AH1|26.0.0.0|AndroidHome-26.0.exe|3e599b804967df1b5a89fa9687164b3bd8817f34701fa637417c8d6e19b4dcec|إحصائيات مجهولة لعدد الأجهزة النشطة، مع الحفاظ على الخصوصية.|Anonymous active-device stats, privacy preserved.
