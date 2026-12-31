@@ -1,1 +1,1 @@
-AH1|26.0.0.0|AndroidHome-26.0.exe|3e599b804967df1b5a89fa9687164b3bd8817f34701fa637417c8d6e19b4dcec|إحصائيات مجهولة لعدد الأجهزة النشطة، مع الحفاظ على الخصوصية.|Anonymous active-device stats, privacy preserved.
+AH1|27.0.0.0|AndroidHome-27.0.exe|c8391b4ddc81c3057ee71ae68c52c8f68d0e29a0659f45102376b8e62d4a904a|إصلاح سحب القوائم من الريموت (زي سحب التاتش باد الحقيقي)، للّاب والموبايل.|Fix dragging sheets from the phone remote, matching a real touchpad.
